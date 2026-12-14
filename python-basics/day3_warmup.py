@@ -6,7 +6,7 @@ if age <= 0:
 elif age > 0 and age <= 5:
     print("I suspect you can't write quite yet...")
 else:
-    print(f" Ok, you're {age} years old")
+    print(f"Ok, you're {age} years old")
 
 # Leap Year
 year = int(input("Please type in a year: "))
